@@ -1,0 +1,43 @@
+:root{
+background-color: rgb(46, 42, 42);
+color: white;
+}
+#img1{
+    visibility: hidden;
+}
+
+#maDiv{
+    height: 100px;
+    width: 100px;
+    background-color: skyblue;
+
+}
+
+#optionsList{
+    list-style-type: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    
+}
+
+
+
+
+#optionsList li{
+    border: 2px solid black;
+    margin: 5px;
+    padding: 10px;
+    background-color: rgb(104, 99, 99);
+    cursor: pointer;
+    text-align: center;
+}
+
+#divCompteur {
+    font-size: 24px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
